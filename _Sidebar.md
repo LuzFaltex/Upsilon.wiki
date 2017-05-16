@@ -1,6 +1,6 @@
 <h3>Getting Started</h3>
 <ol>
- 	<li>Installation</li>
+ 	<li>[Installation](https://github.com/LuzFaltex/FloofChat/wiki/Installation)</li>
  	<li>Creating your account</li>
  	<li>Adding friends / Removing Friends</li>
  	<li>Joining Chat</li>
